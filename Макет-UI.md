@@ -1,1 +1,1 @@
-<img width="1421" height="1739" alt="_Макет_UI_v4 (1)" src="https://github.com/user-attachments/assets/df74d028-5836-43dd-8daf-85d32e20779d" />
+<img alt="_Макет_UI_v4" src="https://github.com/user-attachments/assets/bb967282-f1f7-4dd6-af49-13be9581d6bd" />
